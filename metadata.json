@@ -1,0 +1,6 @@
+{
+  "name": "SONIC NV",
+  "description": "فیلترشکن فوق‌سریع سونیک پشتیبانی از VLESS و VMESS، اتصال خودکار، تست پینگ خودکار و به‌روزرسانی تلگرامی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
